@@ -30,5 +30,8 @@ O sistema tem 3 atores:
 #### 🙍‍♂️Membros:
 Davi Martins Figueiredo - 32246986 <br>
 Enzo Bernal de Matos - 32254091
++ Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
++ Interesse em programação e sistema operacional.
++ Procurando estágio
 
 > Professora Ana Cláudia Rossi
