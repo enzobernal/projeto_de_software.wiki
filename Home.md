@@ -1,6 +1,6 @@
 ## 📖 Sistema de contratação de segurança para eventos 📖
 
-O sistema é feito para facilitar a contratação de uma equipe de segurança para efetuar eventos privados ou públicos, o software desempenha o papel de intermediário e deixa o processo de contratação mais dinâmico para ambos os lados.
+O sistema é feito para facilitar a contratação de uma equipe de segurança para efetuar eventos privados ou públicos. O software desempenha o papel de intermediário e deixa o processo de contratação mais dinâmico para ambos os lados.
 
 O sistema tem 3 atores:
 + O cliente
