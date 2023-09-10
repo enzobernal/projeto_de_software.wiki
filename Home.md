@@ -29,6 +29,9 @@ O sistema tem 3 atores:
 
 #### 🙍‍♂️Membros:
 Davi Martins Figueiredo - 32246986 
++ Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie.
++ Iniciação Científica na área de Astronomia e Exoplanetas.
++ Procurando Estágio.
 
 Enzo Bernal de Matos - 32254091 
 + Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie.
