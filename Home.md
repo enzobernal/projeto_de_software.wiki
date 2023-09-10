@@ -21,6 +21,7 @@ O sistema tem 3 atores:
 + Aceitar evento
   + Caso aceite, propõe o orçamento
 + Recusar evento
++ Cancelar evento
 
 ### O sistema de pagamento
 + Recebe o pagamento
