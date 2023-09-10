@@ -27,8 +27,9 @@ O sistema tem 3 atores:
 + Recebe o pagamento
 
 
-Membros:
+##### Membros:
 Davi Martins Figueiredo - 32246986
+
 Enzo Bernal de Matos - 32254091
 
 Professora Ana Cláudia Rossi
