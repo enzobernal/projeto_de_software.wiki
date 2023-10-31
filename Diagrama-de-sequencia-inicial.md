@@ -1,4 +1,4 @@
-### Diagrama de sequencia inicial
+### Diagrama de sequencia inicial - Enzo
 👮 Fronteira para o cliente que deseja contratar um sistema de segurança 👮
 
 Nome: Enzo Bernal de Matos
