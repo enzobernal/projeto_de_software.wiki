@@ -9,4 +9,5 @@ TIA: 32254091
 
 
 ### Diagrama de sequencia inicial - Davi
+
 ![sequencia](https://github.com/enzobernal/projeto_de_software/assets/144618052/e1674c9d-ce98-49c5-9571-a3e75f13c073)
