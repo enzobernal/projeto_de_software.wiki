@@ -1,5 +1,3 @@
-# Especificação dos cenários dos casos de uso
-
 Cenário de casos de uso - Davi 
 
 TIA: 32246986
