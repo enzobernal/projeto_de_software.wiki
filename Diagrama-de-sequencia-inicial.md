@@ -7,7 +7,7 @@ TIA: 32254091
 
 
 ### Diagrama de sequencia inicial - Davi Martins Figueiredo
-👮 Fronteira para a empresa que deseja ser contratada para um evento 👮
+👮 Fronteira para a empresa que será contratada para um evento 👮
 
 TIA: 32246986
 
