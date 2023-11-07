@@ -1,4 +1,4 @@
-### _[Link para modelo de caso de uso](https://github.com/enzobernal/projeto_de_software.wiki.git)_
+### _[Link para modelo de caso de uso](https://github.com/enzobernal/projeto_de_software/wiki/Modelo-de-caso-de-uso)_
 
 ### Especificação do caso Propor Orçamento - Davi Martins Figueiredo
 
