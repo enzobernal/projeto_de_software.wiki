@@ -1,3 +1,6 @@
+Especificação do Modelo de caso de uso
+https://github.com/enzobernal/projeto_de_software.wiki.git
+
 ### Especificação dos Cenário dos casos de uso - Davi 
 
 TIA: 32246986
