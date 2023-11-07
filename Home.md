@@ -8,19 +8,20 @@ O sistema tem 3 atores:
 + Sistema de processamento de pagamento
 
 ### O cliente tem acesso à:
-+ Registrar evento
-+ Cancelar evento
++ Afiliar-se ao sistema
++ Publicar um evento
 + Consultar avaliações da empresa que aceitou seu evento
-+ Aceitar orçamento
++ Aprovar proposta
   + Caso aceite, efetuará o pagamento
-+ Negociar orçamento
-+ Recusar orçamento
++ Recusar proposta
++ Cancelar evento
 
 ### A empresa a ser contratada tem acesso à:
-+ Registrar empresa
++ Afiliar empresa
 + Aceitar evento
-  + Caso aceite, propõe o orçamento
-+ Recusar evento
++ Propor orçamento
++ Consultar informações do evento
++ Gerenciar agenda de eventos
 + Cancelar evento
 
 ### O sistema de pagamento
