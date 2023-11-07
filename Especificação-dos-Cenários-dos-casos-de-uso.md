@@ -1,6 +1,6 @@
 ### [Modelo de caso de uso](https://github.com/enzobernal/projeto_de_software.wiki.git)
 
-### Especificação dos Cenário dos casos de uso - Davi Martins Figueiredo
+### Especificação do caso Propor Orçamento - Davi Martins Figueiredo
 
 TIA: 32246986
 
@@ -16,7 +16,7 @@ Download em pdf:
 ***
 
 
-### Especificação dos Cenário dos casos de uso - Enzo Bernal de Matos
+### Especificação do caso Publicar Evento - Enzo Bernal de Matos
 
 TIA: 32254091
 
@@ -29,5 +29,4 @@ Download em pdf:
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/ec8f3ea6-95fa-4804-8d5f-a3f049bd3628)
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/c11aaa42-ae81-44d2-b71a-2e7857392caf)
 
-
-
+***
