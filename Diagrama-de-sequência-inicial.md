@@ -3,8 +3,7 @@
 
 TIA: 32254091
 
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/0e8dd2ed-79e3-4e9d-bab5-6ee88ccfb2dd)
-
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/61f07e3f-9bc2-4c66-a337-bd823dd97e2c)
 
 
 ### Diagrama de sequencia inicial - Davi Martins Figueiredo
