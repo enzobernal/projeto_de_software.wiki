@@ -1,5 +1,5 @@
 ### Diagrama de sequência inicial - Enzo Bernal de Matos
-👮 Fronteira para o cliente que deseja cadastrar um evento 👮
+👮 Fronteira para o cliente que deseja publicar um evento 👮
 
 TIA: 32254091
 
