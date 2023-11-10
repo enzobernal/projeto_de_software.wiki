@@ -14,4 +14,6 @@ TIA: 32254091
 
 ### Diagrama de sequência detalhado - Davi Martins Figueiredo
 
-TIA: 
+👮 Diagrama detalhado para a empresa que irá propor o orçamento para um evento 👮
+
+TIA: 32246986
