@@ -1,3 +1,5 @@
+[Diagrama de classes](https://github.com/enzobernal/projeto_de_software/wiki/Diagrama-de-classes-de-projeto)
+
 ### Diagrama de sequência detalhado - Enzo Bernal de Matos
 
 👮 Diagrama detalhado para o cliente que deseja publicar um evento 👮
