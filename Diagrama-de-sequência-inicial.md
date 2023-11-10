@@ -3,7 +3,7 @@
 
 TIA: 32254091
 
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/d64a1194-8868-46af-adaf-e32daeef177b)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/8f911779-f70c-45f3-ab2c-ca88784bf31a)
 
 
 
