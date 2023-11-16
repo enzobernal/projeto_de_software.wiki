@@ -17,4 +17,5 @@ TIA: 32246986
 
 
 
+![Diagrama sem nome](https://github.com/enzobernal/projeto_de_software/assets/144618052/73ecced1-0c7f-4edc-9280-a40a918b40a9)
 
