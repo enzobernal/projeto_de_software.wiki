@@ -1,18 +1,32 @@
-Enzo Bernal de Matos - TIA: 32254091
+👮 Enzo Bernal de Matos - TIA: 32254091 👮
 
 + Caso de uso para que o usuário em questão consiga publicar seu evento
 
-### Especificação do caso 
+## Especificação do caso 
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/cb46d284-95cd-4cf7-9be1-bc1b69a4e926)
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/171e15c6-5a2d-46c3-b653-5050541082a3)
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/8fcfe045-e392-4658-a25f-6b4136fc83aa)
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/ec8f3ea6-95fa-4804-8d5f-a3f049bd3628)
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/c11aaa42-ae81-44d2-b71a-2e7857392caf)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/9b2e7c6d-0392-46c9-abc1-d8e99bbf3488)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/6cc947cd-5ec6-4a1a-a28e-3bb0c6f0c22c)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/daab54be-b872-40da-92b5-e10f458d8c89)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/4a26805a-776f-4d82-8cf0-99176a9ee204)
 
 
+[Download especificação em PDF](https://github.com/enzobernal/projeto_de_software/files/13419009/Template.publicar.evento.-.Enzo.pdf)
 
 
-[Download da especificação em PDF](https://github.com/enzobernal/projeto_de_software/files/13418971/Template.publicar.evento.-.Enzo.pdf)
+***
 
+## Diagrama de sequencia inicial 
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/01aa9861-ff81-4b69-9618-ef4e9fc3640c)
 
+***
+
+## Diagrama de sequencia detalhado
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/9d53160e-fbdb-4997-8eb8-90862a1d23a8)
+
+*Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
+
+***
+
+## Diagrama de classe de projeto 
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/079b7074-258e-43f6-a409-6d88ffbd1429)
