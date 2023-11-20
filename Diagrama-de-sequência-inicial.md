@@ -5,7 +5,7 @@
 
 TIA: 32254091
 
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/8f911779-f70c-45f3-ab2c-ca88784bf31a)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/01aa9861-ff81-4b69-9618-ef4e9fc3640c)
 
 
 
