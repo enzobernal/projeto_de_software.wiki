@@ -22,13 +22,13 @@
 ***
 
 ## Diagrama de sequencia detalhado
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/9d53160e-fbdb-4997-8eb8-90862a1d23a8)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/5bc081e2-c950-4773-8758-25ccba0274c3)
 
 *Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
 
 ***
 
 ## Diagrama de classe de projeto 
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/079b7074-258e-43f6-a409-6d88ffbd1429)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/c2875ced-312b-483d-9282-3908c47d8a6a)
 
 *Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
