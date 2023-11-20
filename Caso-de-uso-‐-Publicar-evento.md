@@ -30,3 +30,5 @@
 
 ## Diagrama de classe de projeto 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/079b7074-258e-43f6-a409-6d88ffbd1429)
+
+*Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
