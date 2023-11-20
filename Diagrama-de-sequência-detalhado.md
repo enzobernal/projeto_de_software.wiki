@@ -8,7 +8,7 @@ TIA: 32254091
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/9d53160e-fbdb-4997-8eb8-90862a1d23a8)
 
-
+*Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
 
 
 
