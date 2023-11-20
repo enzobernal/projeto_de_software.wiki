@@ -2,6 +2,8 @@
 
 + Caso de uso para que o usuário em questão consiga publicar seu evento
 
+***
+
 ## Especificação do caso 
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/cb46d284-95cd-4cf7-9be1-bc1b69a4e926)
