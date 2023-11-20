@@ -12,6 +12,7 @@ Enzo Bernal de Matos - TIA: 32254091
 
 
 
-[Download da especificação em PDF](https://github.com/enzobernal/projeto_de_software/files/13265491/Template.publicar.evento.-.Enzo.pdf)
+
+[Download da especificação em PDF](https://github.com/enzobernal/projeto_de_software/files/13418971/Template.publicar.evento.-.Enzo.pdf)
 
 
