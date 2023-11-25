@@ -19,12 +19,13 @@
 ***
 
 ## Diagrama de sequencia inicial 
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/01aa9861-ff81-4b69-9618-ef4e9fc3640c)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/636e58b6-929c-44c6-b09c-627a4f6ae7db)
+
 
 ***
 
 ## Diagrama de sequencia detalhado
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/5bc081e2-c950-4773-8758-25ccba0274c3)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/d99567d7-f6e1-4a1a-a717-4183314840fd)
 
 *Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
 
