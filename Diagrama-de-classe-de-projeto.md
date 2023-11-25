@@ -1,4 +1,4 @@
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/937f5895-f6b6-4f86-a4cd-2afeacdfb574)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/0e42a0d6-2090-4771-b81e-8a8cbdb59dbc)
 
 ***Falta completar com o propor orçamento***
 
