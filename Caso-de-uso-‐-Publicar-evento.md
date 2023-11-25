@@ -25,7 +25,7 @@
 ***
 
 ## Diagrama de sequencia detalhado
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/8fe7d086-3073-436a-acca-c88e4b8abb31)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/d35e15c4-a702-490e-8bbf-768d8a8a7260)
 
 *Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
 
