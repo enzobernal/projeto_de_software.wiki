@@ -21,6 +21,7 @@
 
 ## Diagrama de sequencia detalhado
 
+![WhatsApp Image 2023-11-26 at 16 05 46](https://github.com/enzobernal/projeto_de_software/assets/144618052/1c06fd82-6a9c-456e-be3f-ca3e384ad915)
 
 *Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
 
