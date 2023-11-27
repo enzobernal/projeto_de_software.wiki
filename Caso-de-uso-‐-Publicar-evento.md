@@ -28,7 +28,7 @@ Obs: Link dos vídeos sobre especificação do caso de uso e diagrama de sequên
 
 ## Diagrama de sequência detalhado
 
-**Link para vídeo do diagrama de sequência detalhado:** https://www.youtube.com/watch?v=0CtNx5uFIb0
+**Link para vídeo do diagrama de sequência detalhado:** https://youtu.be/0CtNx5uFIb0
 
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/45867ce9-d60f-4d15-a84e-58307eb0129b)
