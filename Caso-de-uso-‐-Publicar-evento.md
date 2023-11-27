@@ -31,7 +31,7 @@ Obs: Link dos vídeos sobre especificação do caso de uso e diagrama de sequên
 **Link para vídeo do diagrama de sequência detalhado:** https://youtu.be/eqETYQJpBto
 
 
-![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/939bd66a-cb59-4064-bef8-9d2bac0d45f3)
+![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/45867ce9-d60f-4d15-a84e-58307eb0129b)
 
 
 *Caso a visualização não esteja tão clara abra a imagem em uma nova guia*
