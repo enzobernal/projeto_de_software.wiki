@@ -3,6 +3,7 @@
 + Caso de uso para que a empresa a ser contratada proponha um orçamento ao cliente
 ***
 ## Especificação do caso 
+https://youtu.be/DQSHQAEZdCo
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/cec24b65-5bb3-4f48-af84-23bb8b80ff3e)
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/1a67f151-d2e0-4c84-a5b7-6be2f3d758f6)
