@@ -3,14 +3,16 @@
 
 [Diagrama de caso de uso](https://youtu.be/4rtO-P6cTN8)
 
-dominio
+Diagrama de classe de domínio 
+***
 
 [Especificação do caso de uso - Enzo](https://youtu.be/UXYMvJl-hwg)
 
-especificação davi
+[Especificação do caso de uso - Davi](https://youtu.be/DQSHQAEZdCo)
+***
 
 [Diagrama de sequência detalhado - Enzo](https://youtu.be/0CtNx5uFIb0)
 
-diagrama sequencia davi
-
+Diagrama de sequência detalhado - Davi
+***
 [Diagrama de classe de projeto](https://youtu.be/ettL0S3m6ts)
