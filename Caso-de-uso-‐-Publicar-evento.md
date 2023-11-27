@@ -4,7 +4,7 @@
 
 ***
 
-## Especificação do caso 
+## Especificação do caso de uso
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/cb46d284-95cd-4cf7-9be1-bc1b69a4e926)
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/9b2e7c6d-0392-46c9-abc1-d8e99bbf3488)
@@ -14,6 +14,8 @@
 
 
 [Download especificação em PDF](https://github.com/enzobernal/projeto_de_software/files/13419009/Template.publicar.evento.-.Enzo.pdf)
+
+### Vídeo sobre a especificação do caso de uso!
 
 
 ***
