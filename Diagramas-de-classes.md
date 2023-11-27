@@ -4,6 +4,7 @@
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/5b0a901e-66f7-4ca0-808f-6bcec3236706)
 
+***
 
 ### Diagrama de classe de projeto
 
