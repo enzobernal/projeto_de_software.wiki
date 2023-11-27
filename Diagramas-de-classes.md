@@ -1,5 +1,6 @@
 ### Importante
 Se as imagens estiverem indisponíveis vá para outra aba e volte ou recarregue a página, isso é um problema que está acontecendo no github as vezes, porém, todas as vezes foi possível visualizar normalmente efetuando uma dessas ou as duas formas citadas acima!
+***
 
 ### Diagrama de classe de domínio
 
