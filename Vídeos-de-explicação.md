@@ -1,6 +1,6 @@
 ### Redirecionamento para os vídeos
 ***
-[Diagrama de classe de uso](https://youtu.be/4rtO-P6cTN8)
+[Diagrama de caso de uso](https://youtu.be/4rtO-P6cTN8)
 ***
 dominio
 ***
