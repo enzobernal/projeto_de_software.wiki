@@ -1,16 +1,16 @@
-### Redirecionamento para os vídeos
-***
+### 🎥 Redirecionamento direto para os vídeos 🎥
++ Obs: Vale lembrar que em cada parte da WIKI que fala sobre o assunto específico também tem disponível o link para o vídeo do assunto em questão.
+
 [Diagrama de caso de uso](https://youtu.be/4rtO-P6cTN8)
-***
+
 dominio
-***
+
 [Especificação do caso de uso - Enzo](https://youtu.be/UXYMvJl-hwg)
-***
+
 especificação davi
-***
+
 [Diagrama de sequência detalhado - Enzo](https://youtu.be/eqETYQJpBto)
-***
+
 diagrama sequencia davi
-***
+
 [Diagrama de classe de projeto](https://youtu.be/SdNMZD4GFFc)
-***
