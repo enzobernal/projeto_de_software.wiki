@@ -14,7 +14,6 @@ O sistema tem 3 atores:
 + Aprovar proposta
   + Caso aceite, efetuará o pagamento
 + Recusar proposta
-+ Cancelar evento
 
 ### A empresa a ser contratada tem acesso à:
 + Afiliar empresa
@@ -22,7 +21,6 @@ O sistema tem 3 atores:
 + Propor orçamento
 + Consultar informações do evento
 + Gerenciar agenda de eventos
-+ Cancelar evento
 
 ### O sistema de pagamento
 + Recebe o pagamento
