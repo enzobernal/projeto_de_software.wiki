@@ -2,6 +2,7 @@
 
 + Caso de uso para que o usuário em questão consiga publicar seu evento
 
+Obs: Vídeos sobre especificação do caso de uso e diagrama de sequência detalhado abaixo
 ***
 
 ## Especificação do caso de uso
