@@ -13,4 +13,4 @@ especificação davi
 
 diagrama sequencia davi
 
-[Diagrama de classe de projeto](https://youtu.be/SdNMZD4GFFc)
+[Diagrama de classe de projeto](https://youtu.be/ettL0S3m6ts)
