@@ -2,10 +2,12 @@
 
 + Caso de uso para que o usuário em questão consiga publicar seu evento
 
-Obs: Vídeos sobre especificação do caso de uso e diagrama de sequência detalhado abaixo
+Obs: Link dos vídeos sobre especificação do caso de uso e diagrama de sequência detalhado abaixo
 ***
 
 ## Especificação do caso de uso
+
+**Link para vídeo sobre a especificação:** https://youtu.be/UXYMvJl-hwg
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/cb46d284-95cd-4cf7-9be1-bc1b69a4e926)
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/9b2e7c6d-0392-46c9-abc1-d8e99bbf3488)
@@ -16,9 +18,6 @@ Obs: Vídeos sobre especificação do caso de uso e diagrama de sequência detal
 
 [Download especificação em PDF](https://github.com/enzobernal/projeto_de_software/files/13419009/Template.publicar.evento.-.Enzo.pdf)
 
-### Vídeo sobre a especificação do caso de uso!
-
-
 ***
 
 ## Diagrama de sequencia inicial 
@@ -27,7 +26,11 @@ Obs: Vídeos sobre especificação do caso de uso e diagrama de sequência detal
 
 ***
 
-## Diagrama de sequencia detalhado
+## Diagrama de sequência detalhado
+
+**Link para vídeo do diagrama de sequência detalhado:** https://youtu.be/eqETYQJpBto
+
+
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/939bd66a-cb59-4064-bef8-9d2bac0d45f3)
 
 
