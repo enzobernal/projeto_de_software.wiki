@@ -1,5 +1,5 @@
 ### 🎥 Redirecionamento direto para os vídeos 🎥
-+ Obs: Vale lembrar que em cada parte da WIKI que fala sobre o assunto específico também tem disponível o link para o vídeo do assunto em questão.
++ Obs: Vale lembrar que em cada parte da WIKI que fala sobre o assunto específico também é disponibilizado o link para o vídeo do assunto em questão.
 
 [Diagrama de caso de uso](https://youtu.be/4rtO-P6cTN8)
 
