@@ -9,7 +9,7 @@ dominio
 
 especificação davi
 
-[Diagrama de sequência detalhado - Enzo](https://youtu.be/eqETYQJpBto)
+[Diagrama de sequência detalhado - Enzo](https://youtu.be/0CtNx5uFIb0)
 
 diagrama sequencia davi
 
