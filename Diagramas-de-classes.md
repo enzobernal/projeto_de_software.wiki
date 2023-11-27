@@ -12,9 +12,9 @@ Se as imagens estiverem indisponíveis vá para outra aba e volte ou recarregue 
 
 ### Diagrama de classe de projeto
 
-**Link para vídeo sobre o diagrama de classe de projeto:**
+**Link para vídeo sobre o diagrama de classe de projeto:** https://youtu.be/ettL0S3m6ts
 
-**Parte 1 (aguardando outra parte para juntar os vídeos):** https://youtu.be/SdNMZD4GFFc
+
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/e57bc59b-d4b3-4a85-981a-23974a3e93d7)
 
