@@ -25,6 +25,7 @@ https://youtu.be/DQSHQAEZdCo
 ***
 
 ## Diagrama de sequencia detalhado
+https://youtu.be/PKOj0SI7pvk
 
 ![WhatsApp Image 2023-11-26 at 16 05 46](https://github.com/enzobernal/projeto_de_software/assets/144618052/1c06fd82-6a9c-456e-be3f-ca3e384ad915)
 
