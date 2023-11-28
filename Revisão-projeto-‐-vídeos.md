@@ -13,6 +13,6 @@
 
 [Diagrama de sequência detalhado - Enzo](https://youtu.be/0CtNx5uFIb0)
 
-Diagrama de sequência detalhado - Davi
+[Diagrama de sequência detalhado - Davi](https://youtu.be/PKOj0SI7pvk)
 ***
 [Diagrama de classe de projeto](https://youtu.be/ettL0S3m6ts)
