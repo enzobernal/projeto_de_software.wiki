@@ -5,6 +5,7 @@ Se as imagens estiverem indisponíveis vá para outra aba e volte ou recarregue 
 ### Diagrama de classe de domínio
 
 **Link para vídeo sobre o diagrama de classe de domínio:**
+https://youtu.be/gPdbV_FIyE4
 
 ![image](https://github.com/enzobernal/projeto_de_software/assets/144608781/5b0a901e-66f7-4ca0-808f-6bcec3236706)
 
